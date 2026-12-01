@@ -2,7 +2,7 @@
 
 **Desarrollador Full Stack Junior** · Laravel · React · Node.js · Python · IA aplicada (NLP)
 
-Egresado de Ingeniería Informática en la Universidad Nacional de Trujillo, Perú.
+Egresado de Ingeniería Informática de la Universidad Nacional de Trujillo, Perú (2026).
 
 *Full Stack Developer focused on Laravel, React and Python, with hands-on work in NLP and computer vision. English: C1.*
 
@@ -32,7 +32,8 @@ Egresado de Ingeniería Informática en la Universidad Nacional de Trujillo, Per
 - **Frontend:** React · Tailwind CSS · Vite · HTML5 · CSS3 · JavaScript
 - **Bases de datos:** PostgreSQL · MySQL · SQLite · Prisma · Eloquent
 - **IA y datos:** Python · Whisper · spaCy · FAISS · TensorFlow · OpenCV · Streamlit
-- **Herramientas:** Docker · Docker Compose · Git · GitHub · Unity
+- **Datos y cloud:** pandas · Hugging Face · Power BI · SQL Server · AWS
+- **Herramientas:** Docker · Docker Compose · Git · GitHub · Unity · metodologías ágiles (Scrum)
 
 ### Certificaciones
 
@@ -42,6 +43,6 @@ Inglés C1 — [EF SET](https://cert.efset.org/es/RyiY1P)
 
 ### Contacto
 
-Busco **prácticas profesionales o un puesto de desarrollador junior** (presencial en Trujillo, híbrido o remoto).
+Busco **prácticas profesionales o un puesto de desarrollador junior**. **Disponibilidad inmediata:** presencial en Trujillo, híbrido o remoto.
 
 [LinkedIn](https://www.linkedin.com/in/sergelopezlozano/) · [Portafolio](https://serge21j.github.io/portafolio_web_SergeLopez/) · sergelopezlozano21@gmail.com
